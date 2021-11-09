@@ -27,5 +27,8 @@ This is our agile project , our group is (no. 100)
 [Gant chart](https://easyupload.io/6somuf)
 [Our Gantt Chart](https://github.com/NoorEIT2/e-shopping/blob/main/Agile_L2_Ck4.xlsx)
 
+#Risk register 
+[Risk register](https://github.com/NoorEIT2/Group-100---2021/blob/master/risk_register.docx)
+
 
 
