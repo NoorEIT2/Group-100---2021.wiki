@@ -6,10 +6,10 @@ This is our agile project , our group is (no. 100)
 * Adam 
 
 ## Stakeholder register 
-
+[SR](https://github.com/NoorEIT2/e-shopping/blob/main/Agile_L2_Ck4.xlsx)
 
 ## Persona
-
+[P](https://github.com/NoorEIT2/e-shopping/blob/main/Agile_L2_Ck4.xlsx)
 
 ## Resource list
 
