@@ -30,11 +30,13 @@ This is our agile project , our group is (no. 100)
 # Risk register 
 [Risk register](https://github.com/NoorEIT2/Group-100---2021/blob/master/risk_register.docx)
 
-# User acceptance testing 
-[UAT ](https://github.com/NoorEIT2/Group-100---2021/blob/master/User%20Acceptance%20Tests.xlsx)
+# User Acceptance testing (UAT) 
+[UAT](https://github.com/NoorEIT2/Group-100---2021/blob/master/User%20Acceptance%20Tests.xlsx)
 
 # GitHub boards 
 [Our GitHub board](https://github.com/NoorEIT2/Group-100---2021/projects/1)
+
+
 
 
 
